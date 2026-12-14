@@ -18,9 +18,6 @@ Students with higher attendance rates are expected to achieve higher exam scores
 
 4.  Can students with lower attendance but longer study hours achieve similar exam scores to students with higher attendance?
 
-5. Which numerical factors have the strongest correlation with exam scores?
-
-6. How does academic performance differ across categorical factors such as motivation, family income, and parental involvement?
 
 
 ## Dataset
